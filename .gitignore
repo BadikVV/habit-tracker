@@ -10,3 +10,7 @@ TestResults/
 *.db-shm
 *.db-wal
 .env
+projects.md
+dockerfile.txt
+decisions.md
+decisions

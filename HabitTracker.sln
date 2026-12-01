@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HabitTracker.API", "HabitTracker.API\HabitTracker.API.csproj", "{7BF252B4-6025-4AE9-A839-FE4CF37EF88D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HabitTracker.Tests", "HabitTracker.Tests\HabitTracker.Tests.csproj", "{6AED12DA-8F31-4C9D-AA0C-AE953DC87B12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BF252B4-6025-4AE9-A839-FE4CF37EF88D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BF252B4-6025-4AE9-A839-FE4CF37EF88D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BF252B4-6025-4AE9-A839-FE4CF37EF88D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BF252B4-6025-4AE9-A839-FE4CF37EF88D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AED12DA-8F31-4C9D-AA0C-AE953DC87B12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AED12DA-8F31-4C9D-AA0C-AE953DC87B12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AED12DA-8F31-4C9D-AA0C-AE953DC87B12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AED12DA-8F31-4C9D-AA0C-AE953DC87B12}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
